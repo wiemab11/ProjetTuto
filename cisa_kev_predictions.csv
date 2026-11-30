@@ -1,0 +1,166 @@
+cve_id,vendor_project,product,vulnerability_name,proba_critical,priorite
+CVE-2022-26134,atlassian,Confluence Server/Data Center,Atlassian Confluence Server and Data Center Remote Code Execution Vulnerability,0.874,🔴 URGENT
+CVE-2014-7169,gnu,Bourne-Again Shell (Bash),GNU Bourne-Again Shell (Bash) Arbitrary Code Execution Vulnerability,0.863,🔴 URGENT
+CVE-2013-4810,hewlett packard (hp),"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management",HP Multiple Products Remote Code Execution Vulnerability,0.849,🔴 URGENT
+CVE-2022-22954,vmware,Workspace ONE Access and Identity Manager,VMware Workspace ONE Access and Identity Manager Server-Side Template Injection Vulnerability,0.845,🔴 URGENT
+CVE-2014-9163,adobe,Flash Player,Adobe Flash Player Stack-Based Buffer Overflow Vulnerability,0.818,🔴 URGENT
+CVE-2015-2051,d-link,DIR-645 Router,D-Link DIR-645 Router Remote Code Execution Vulnerability,0.812,🔴 URGENT
+CVE-2010-4344,exim,Exim,Exim Heap-Based Buffer Overflow Vulnerability,0.801,🔴 URGENT
+CVE-2009-1151,phpmyadmin,phpMyAdmin,phpMyAdmin Remote Code Execution Vulnerability,0.792,🔴 URGENT
+CVE-2007-3010,alcatel,OmniPCX Enterprise,Alcatel OmniPCX Enterprise Remote Code Execution Vulnerability,0.791,🔴 URGENT
+CVE-2010-1871,red hat,JBoss Seam 2,Red Hat Linux JBoss Seam 2 Remote Code Execution Vulnerability,0.779,🔴 URGENT
+CVE-2005-2773,hewlett packard (hp),OpenView Network Node Manager,HP OpenView Network Node Manager Remote Code Execution Vulnerability,0.754,🔴 URGENT
+CVE-2015-0311,adobe,Flash Player,Adobe Flash Player Remote Code Execution Vulnerability,0.753,🔴 URGENT
+CVE-2015-5119,adobe,Flash Player,Adobe Flash Player Use-After-Free Vulnerability,0.752,🔴 URGENT
+CVE-2012-1823,php,PHP,PHP-CGI Query String Parameter Vulnerability,0.746,🔴 URGENT
+CVE-2015-7645,adobe,Flash Player,Adobe Flash Player Arbitrary Code Execution Vulnerability,0.745,🔴 URGENT
+CVE-2015-3113,adobe,Flash Player,Adobe Flash Player Heap-Based Buffer Overflow Vulnerability,0.745,🔴 URGENT
+CVE-2015-4852,oracle,Oracle WebLogic Server,Oracle WebLogic Server Remote Code Execution Vulnerability,0.743,🔴 URGENT
+CVE-2015-0313,adobe,Flash Player,Adobe Flash Player Use-After-Free Vulnerability,0.721,🔴 URGENT
+CVE-2013-0625,adobe,ColdFusion,Adobe ColdFusion Authentication Bypass Vulnerability,0.704,🔴 URGENT
+CVE-2012-1535,adobe,Flash Player,Adobe Flash Player Arbitrary Code Execution Vulnerability,0.701,🔴 URGENT
+CVE-2011-0611,adobe,Flash Player,Adobe Flash Player Remote Code Execution Vulnerability,0.697,🟠 À SURVEILLER
+CVE-2009-0927,adobe,Reader and Acrobat,Adobe Reader and Adobe Acrobat Stack-Based Buffer Overflow Vulnerability,0.694,🟠 À SURVEILLER
+CVE-2010-2883,adobe,Reader and Acrobat,Adobe Acrobat and Reader Stack-Based Buffer Overflow Vulnerability,0.682,🟠 À SURVEILLER
+CVE-2015-5123,adobe,Flash Player,Adobe Flash Player Use-After-Free Vulnerability,0.68,🟠 À SURVEILLER
+CVE-2010-0738,red hat,JBoss,Red Hat JBoss Authentication Bypass Vulnerability,0.67,🟠 À SURVEILLER
+CVE-2015-5122,adobe,Flash Player,Adobe Flash Player Use-After-Free Vulnerability,0.667,🟠 À SURVEILLER
+CVE-2012-4681,oracle,Java SE,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability,0.662,🟠 À SURVEILLER
+CVE-2007-5659,adobe,Acrobat and Reader,Adobe Acrobat and Reader Buffer Overflow Vulnerability,0.66,🟠 À SURVEILLER
+CVE-2013-0641,adobe,Reader,Adobe Reader Buffer Overflow Vulnerability,0.649,🟠 À SURVEILLER
+CVE-2014-3120,elastic,Elasticsearch,Elasticsearch Remote Code Execution Vulnerability,0.643,🟠 À SURVEILLER
+CVE-2015-2590,oracle,Java SE,Oracle Java SE and Java SE Embedded Remote Code Execution Vulnerability,0.64,🟠 À SURVEILLER
+CVE-2009-3953,adobe,Acrobat and Reader,Adobe Acrobat and Reader Universal 3D Remote Code Execution Vulnerability,0.64,🟠 À SURVEILLER
+CVE-2013-0632,adobe,ColdFusion,Adobe ColdFusion Authentication Bypass Vulnerability,0.632,🟠 À SURVEILLER
+CVE-2015-3043,adobe,Flash Player,Adobe Flash Player Memory Corruption Vulnerability,0.622,🟠 À SURVEILLER
+CVE-2013-2251,apache,Struts,Apache Struts Improper Input Validation Vulnerability,0.62,🟠 À SURVEILLER
+CVE-2014-8439,adobe,Flash Player,Adobe Flash Player Dereferenced Pointer Vulnerability,0.62,🟠 À SURVEILLER
+CVE-2011-0609,adobe,Flash Player,Adobe Flash Player Unspecified Vulnerability,0.615,🟠 À SURVEILLER
+CVE-2015-1635,microsoft,HTTP.sys,Microsoft HTTP.sys Remote Code Execution Vulnerability,0.601,🟠 À SURVEILLER
+CVE-2009-1862,adobe,"Acrobat and Reader, Flash Player","Adobe Acrobat and Reader, Flash Player Unspecified Vulnerability",0.592,🟠 À SURVEILLER
+CVE-2019-8720,webkitgtk,WebKitGTK,WebKitGTK Memory Corruption Vulnerability,0.589,🟠 À SURVEILLER
+CVE-2008-2992,adobe,Acrobat and Reader,Adobe Reader and Acrobat Input Validation Vulnerability,0.586,🟠 À SURVEILLER
+CVE-2014-0496,adobe,Reader and Acrobat,Adobe Reader and Acrobat Use-After-Free Vulnerability,0.582,🟠 À SURVEILLER
+CVE-2010-0188,adobe,Reader and Acrobat,Adobe Reader and Acrobat Arbitrary Code Execution Vulnerability,0.581,🟠 À SURVEILLER
+CVE-2012-0507,oracle,Java SE,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability,0.578,🟠 À SURVEILLER
+CVE-2012-1723,oracle,Java SE,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability,0.57,🟠 À SURVEILLER
+CVE-2012-5054,adobe,Flash Player,Adobe Flash Player Integer Overflow Vulnerability,0.568,🟠 À SURVEILLER
+CVE-2011-3544,oracle,Java SE JDK and JRE,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability,0.562,🟠 À SURVEILLER
+CVE-2022-26486,mozilla,Firefox,Mozilla Firefox Use-After-Free Vulnerability,0.56,🟠 À SURVEILLER
+CVE-2012-0754,adobe,Flash Player,Adobe Flash Player Memory Corruption Vulnerability,0.553,🟠 À SURVEILLER
+CVE-2014-0546,adobe,Acrobat and Reader,Adobe Acrobat and Reader Sandbox Bypass Vulnerability,0.552,🟠 À SURVEILLER
+CVE-2012-5076,oracle,Java SE,Oracle Java SE Sandbox Bypass Vulnerability,0.552,🟠 À SURVEILLER
+CVE-2010-2861,adobe,ColdFusion,Adobe ColdFusion Directory Traversal Vulnerability,0.531,🟠 À SURVEILLER
+CVE-2022-31460,owl labs,Meeting Owl Pro and Whiteboard Owl,Meeting Owl Pro and Whiteboard Owl Hard-Coded Credentials Vulnerability,0.531,🟠 À SURVEILLER
+CVE-2013-0422,oracle,Java Runtime Environment (JRE),Oracle JRE Remote Code Execution Vulnerability,0.529,🟠 À SURVEILLER
+CVE-2010-1297,adobe,Flash Player,Adobe Flash Player Memory Corruption Vulnerability,0.524,🟠 À SURVEILLER
+CVE-2012-2034,adobe,Flash Player,Adobe Flash Player Memory Corruption Vulnerability,0.512,🟠 À SURVEILLER
+CVE-2012-0518,oracle,Fusion Middleware,Oracle Fusion Middleware Unspecified Vulnerability,0.504,🟠 À SURVEILLER
+CVE-2010-1428,red hat,JBoss,Red Hat JBoss Information Disclosure Vulnerability,0.501,🟠 À SURVEILLER
+CVE-2013-3346,adobe,Reader and Acrobat,Adobe Reader and Acrobat Memory Corruption Vulnerability,0.494,🟠 À SURVEILLER
+CVE-2013-0431,oracle,Java Runtime Environment (JRE),Oracle JRE Sandbox Bypass Vulnerability,0.486,🟠 À SURVEILLER
+CVE-2014-0780,indusoft,Web Studio,InduSoft Web Studio NTWebServer Directory Traversal Vulnerability,0.484,🟠 À SURVEILLER
+CVE-2015-4902,oracle,Java SE,Oracle Java SE Integrity Check Vulnerability,0.483,🟠 À SURVEILLER
+CVE-2015-1427,elastic,Elasticsearch,Elasticsearch Groovy Scripting Engine Remote Code Execution Vulnerability,0.478,🟠 À SURVEILLER
+CVE-2012-1710,oracle,Fusion Middleware,Oracle Fusion Middleware Unspecified Vulnerability,0.471,🟠 À SURVEILLER
+CVE-2022-22960,vmware,Multiple Products,VMware Multiple Products Privilege Escalation Vulnerability,0.462,🟠 À SURVEILLER
+CVE-2013-3993,ibm,InfoSphere BigInsights,IBM InfoSphere BigInsights Invalid Input Vulnerability,0.462,🟠 À SURVEILLER
+CVE-2013-2729,adobe,Reader and Acrobat,Adobe Reader and Acrobat Arbitrary Integer Overflow Vulnerability,0.454,🟠 À SURVEILLER
+CVE-2012-0391,apache,Struts 2,Apache Struts 2 Improper Input Validation Vulnerability,0.454,🟠 À SURVEILLER
+CVE-2013-0640,adobe,Reader and Acrobat,Adobe Reader and Acrobat Memory Corruption Vulnerability,0.45,🟠 À SURVEILLER
+CVE-2015-0310,adobe,Flash Player,Adobe Flash Player ASLR Bypass Vulnerability,0.44,🟠 À SURVEILLER
+CVE-2009-4324,adobe,Acrobat and Reader,Adobe Acrobat and Reader Use-After-Free Vulnerability,0.437,🟠 À SURVEILLER
+CVE-2022-26485,mozilla,Firefox,Mozilla Firefox Use-After-Free Vulnerability,0.435,🟠 À SURVEILLER
+CVE-2012-3152,oracle,Oracle Reports Developer,Oracle Reports Developer Arbitrary File Read and Upload vulnerability,0.432,🟠 À SURVEILLER
+CVE-2011-1889,microsoft,Forefront Threat Management Gateway (TMG),Microsoft Forefront TMG Remote Code Execution Vulnerability,0.428,🟠 À SURVEILLER
+CVE-2013-2465,oracle,Java SE,Oracle Java SE Unspecified Vulnerability,0.42,🟠 À SURVEILLER
+CVE-2008-0655,adobe,Acrobat and Reader,Adobe Acrobat and Reader Unspecified Vulnerability,0.407,🟠 À SURVEILLER
+CVE-2015-3035,tp-link,Multiple Archer Devices,TP-Link Multiple Archer Devices Directory Traversal Vulnerability,0.406,🟠 À SURVEILLER
+CVE-2010-0840,oracle,Java Runtime Environment (JRE),Oracle JRE Unspecified Vulnerability,0.395,🟠 À SURVEILLER
+CVE-2011-2462,adobe,Acrobat and Reader,Adobe Acrobat and Reader Universal 3D Memory Corruption Vulnerability,0.394,🟠 À SURVEILLER
+CVE-2013-1690,mozilla,Firefox and Thunderbird,Mozilla Firefox and Thunderbird Denial-of-Service Vulnerability,0.363,🟠 À SURVEILLER
+CVE-2013-2423,oracle,Java Runtime Environment (JRE),Oracle JRE Unspecified Vulnerability,0.358,🟠 À SURVEILLER
+CVE-2014-0130,rails,Ruby on Rails,Ruby on Rails Directory Traversal Vulnerability,0.307,🟢 STANDARD
+CVE-2013-0631,adobe,ColdFusion,Adobe ColdFusion Information Disclosure Vulnerability,0.306,🟢 STANDARD
+CVE-2010-4345,exim,Exim,Exim Privilege Escalation Vulnerability,0.297,🟢 STANDARD
+CVE-2009-3960,adobe,BlazeDS,Adobe BlazeDS Information Disclosure Vulnerability,0.294,🟢 STANDARD
+CVE-2008-3431,oracle,VirtualBox,Oracle VirtualBox Insufficient Input Validation Vulnerability,0.292,🟢 STANDARD
+CVE-2013-0629,adobe,ColdFusion,Adobe ColdFusion Directory Traversal Vulnerability,0.282,🟢 STANDARD
+CVE-2015-4068,arcserve,Unified Data Protection (UDP),Arcserve Unified Data Protection (UDP) Directory Traversal Vulnerability,0.281,🟢 STANDARD
+CVE-2014-6352,microsoft,Windows,Microsoft Windows Code Injection Vulnerability,0.264,🟢 STANDARD
+CVE-2013-0074,microsoft,Silverlight,Microsoft Silverlight Double Dereference Vulnerability,0.256,🟢 STANDARD
+CVE-2010-2572,microsoft,PowerPoint,Microsoft PowerPoint Buffer Overflow Vulnerability,0.256,🟢 STANDARD
+CVE-2012-0151,microsoft,Windows,Microsoft Windows Authenticode Signature Verification Remote Code Execution Vulnerability,0.249,🟢 STANDARD
+CVE-2012-0767,adobe,Flash Player,Adobe Flash Player Cross-Site Scripting (XSS) Vulnerability,0.246,🟢 STANDARD
+CVE-2022-20821,cisco,IOS XR,Cisco IOS XR Open Port Vulnerability,0.244,🟢 STANDARD
+CVE-2010-3333,microsoft,Office,Microsoft Office Stack-based Buffer Overflow Vulnerability,0.234,🟢 STANDARD
+CVE-2015-4495,mozilla,Firefox,Mozilla Firefox Security Feature Bypass Vulnerability,0.228,🟢 STANDARD
+CVE-2015-0666,cisco,Prime Data Center Network Manager (DCNM),Cisco Prime Data Center Network Manager (DCNM) Directory Traversal Vulnerability,0.222,🟢 STANDARD
+CVE-2012-0158,microsoft,MSCOMCTL.OCX,Microsoft MSCOMCTL.OCX Remote Code Execution Vulnerability,0.218,🟢 STANDARD
+CVE-2006-2492,microsoft,Word,Microsoft Word Malformed Object Pointer Vulnerability,0.217,🟢 STANDARD
+CVE-2012-2539,microsoft,Word,Microsoft Word Remote Code Execution Vulnerability,0.214,🟢 STANDARD
+CVE-2022-22675,apple,macOS,Apple macOS Out-of-Bounds Write Vulnerability,0.212,🟢 STANDARD
+CVE-2013-3900,microsoft,WinVerifyTrust function,Microsoft WinVerifyTrust function Remote Code Execution,0.209,🟢 STANDARD
+CVE-2013-1675,mozilla,Firefox,Mozilla Firefox Information Disclosure Vulnerability,0.205,🟢 STANDARD
+CVE-2015-1671,microsoft,Windows,Microsoft Windows Remote Code Execution Vulnerability,0.2,🟢 STANDARD
+CVE-2014-4114,microsoft,Windows,Microsoft Windows Object Linking & Embedding (OLE) Remote Code Execution Vulnerability,0.194,🟢 STANDARD
+CVE-2012-1856,microsoft,Office,Microsoft Office MSCOMCTL.OCX Remote Code Execution Vulnerability,0.18,🟢 STANDARD
+CVE-2014-4404,apple,OS X,Apple OS X Heap-Based Buffer Overflow Vulnerability,0.175,🟢 STANDARD
+CVE-2014-3153,linux,Kernel,Linux Kernel Privilege Escalation Vulnerability,0.165,🟢 STANDARD
+CVE-2014-6332,microsoft,Windows,Microsoft Windows Object Linking & Embedding (OLE) Automation Array Remote Code Execution Vulnerability,0.162,🟢 STANDARD
+CVE-2009-0563,microsoft,Office,Microsoft Office Buffer Overflow Vulnerability,0.161,🟢 STANDARD
+CVE-2015-1130,apple,OS X,Apple OS X Authentication Bypass Vulnerability,0.154,🟢 STANDARD
+CVE-2013-2551,microsoft,Internet Explorer,Microsoft Internet Explorer Use-After-Free Vulnerability,0.146,🟢 STANDARD
+CVE-2014-1761,microsoft,Word,Microsoft Word Memory Corruption Vulnerability,0.145,🟢 STANDARD
+CVE-2010-4398,microsoft,Windows,Microsoft Windows Kernel Stack-Based Buffer Overflow Vulnerability,0.145,🟢 STANDARD
+CVE-2013-3896,microsoft,Silverlight,Microsoft Silverlight Information Disclosure Vulnerability,0.145,🟢 STANDARD
+CVE-2013-5223,d-link,DSL-2760U,D-Link DSL-2760U Gateway Cross-Site Scripting Vulnerability,0.144,🟢 STANDARD
+CVE-2012-1889,microsoft,XML Core Services,Microsoft XML Core Services Memory Corruption Vulnerability,0.144,🟢 STANDARD
+CVE-2013-1331,microsoft,Office,Microsoft Office Buffer Overflow Vulnerability,0.144,🟢 STANDARD
+CVE-2006-1547,apache,Struts 1,Apache Struts 1 ActionForm Denial-of-Service Vulnerability,0.143,🟢 STANDARD
+CVE-2013-1347,microsoft,Internet Explorer,Microsoft Internet Explorer Remote Code Execution Vulnerability,0.141,🟢 STANDARD
+CVE-2013-3906,microsoft,Graphics Component,Microsoft Graphics Component Memory Corruption Vulnerability,0.134,🟢 STANDARD
+CVE-2015-2426,microsoft,Windows,Microsoft Windows Adobe Type Manager Library Remote Code Execution Vulnerability,0.133,🟢 STANDARD
+CVE-2014-0322,microsoft,Internet Explorer,Microsoft Internet Explorer Use-After-Free Vulnerability,0.131,🟢 STANDARD
+CVE-2009-3129,microsoft,Excel,Microsoft Excel Featheader Record Memory Corruption Vulnerability,0.13,🟢 STANDARD
+CVE-2015-2545,microsoft,Office,Microsoft Office Malformed EPS File Vulnerability,0.125,🟢 STANDARD
+CVE-2014-1776,microsoft,Internet Explorer,Microsoft Internet Explorer Use-After-Free Vulnerability,0.122,🟢 STANDARD
+CVE-2014-4148,microsoft,Windows,Microsoft Windows Remote Code Execution Vulnerability,0.113,🟢 STANDARD
+CVE-2009-0557,microsoft,Office,Microsoft Office Object Record Corruption Vulnerability,0.108,🟢 STANDARD
+CVE-2010-3035,cisco,IOS XR,Cisco IOS XR Border Gateway Protocol (BGP) Denial-of-Service Vulnerability,0.106,🟢 STANDARD
+CVE-2009-2055,cisco,IOS XR,Cisco IOS XR Border Gateway Protocol (BGP) Denial-of-Service Vulnerability,0.106,🟢 STANDARD
+CVE-2015-1770,microsoft,Office,Microsoft Office Uninitialized Memory Use Vulnerability,0.104,🟢 STANDARD
+CVE-2013-3897,microsoft,Internet Explorer,Microsoft Internet Explorer Use-After-Free Vulnerability,0.102,🟢 STANDARD
+CVE-2022-1096,google,Chromium V8,Google Chromium V8 Type Confusion Vulnerability,0.102,🟢 STANDARD
+CVE-2011-2005,microsoft,Ancillary Function Driver (afd.sys),Microsoft Ancillary Function Driver (afd.sys) Improper Input Validation Vulnerability,0.1,🟢 STANDARD
+CVE-2012-4969,microsoft,Internet Explorer,Microsoft Internet Explorer Use-After-Free Vulnerability,0.099,🟢 STANDARD
+CVE-2022-22674,apple,macOS,Apple macOS Out-of-Bounds Read Vulnerability,0.096,🟢 STANDARD
+CVE-2015-0016,microsoft,Windows,Microsoft Windows TS WebProxy Directory Traversal Vulnerability,0.095,🟢 STANDARD
+CVE-2014-1812,microsoft,Windows,Microsoft Windows Group Policy Privilege Escalation,0.094,🟢 STANDARD
+CVE-2015-0071,microsoft,Internet Explorer,Microsoft Internet Explorer ASLR Bypass Vulnerability,0.092,🟢 STANDARD
+CVE-2014-4077,microsoft,Input Method Editor (IME) Japanese,Microsoft IME Japanese Privilege Escalation Vulnerability,0.09,🟢 STANDARD
+CVE-2015-1642,microsoft,Office,Microsoft Office Memory Corruption Vulnerability,0.089,🟢 STANDARD
+CVE-2010-0232,microsoft,Windows,Microsoft Windows Kernel Exception Handler Vulnerability,0.085,🟢 STANDARD
+CVE-2014-6324,microsoft,Kerberos Key Distribution Center (KDC),Microsoft Kerberos Key Distribution Center (KDC) Privilege Escalation Vulnerability,0.085,🟢 STANDARD
+CVE-2015-1641,microsoft,Office,Microsoft Office Memory Corruption vulnerability,0.084,🟢 STANDARD
+CVE-2015-2424,microsoft,PowerPoint,Microsoft PowerPoint Memory Corruption Vulnerability,0.083,🟢 STANDARD
+CVE-2013-3660,microsoft,Win32k,Microsoft Win32k Privilege Escalation Vulnerability,0.082,🟢 STANDARD
+CVE-2004-0210,microsoft,Windows,Microsoft Windows Privilege Escalation Vulnerability,0.075,🟢 STANDARD
+CVE-2015-2425,microsoft,Internet Explorer,Microsoft Internet Explorer Memory Corruption Vulnerability,0.073,🟢 STANDARD
+CVE-2015-2502,microsoft,Internet Explorer,Microsoft Internet Explorer Memory Corruption Vulnerability,0.071,🟢 STANDARD
+CVE-2009-1123,microsoft,Windows,Microsoft Windows Improper Input Validation Vulnerability,0.07,🟢 STANDARD
+CVE-2014-2817,microsoft,Internet Explorer,Microsoft Internet Explorer Privilege Escalation Vulnerability,0.065,🟢 STANDARD
+CVE-2015-2419,microsoft,Internet Explorer,Microsoft Internet Explorer Memory Corruption Vulnerability,0.062,🟢 STANDARD
+CVE-2015-1701,microsoft,Win32k,Microsoft Win32k Privilege Escalation Vulnerability,0.061,🟢 STANDARD
+CVE-2014-4123,microsoft,Internet Explorer,Microsoft Internet Explorer Privilege Escalation Vulnerability,0.061,🟢 STANDARD
+CVE-2022-1364,google,Chromium V8 Engine,Google Chromium V8 Type Confusion Vulnerability,0.058,🟢 STANDARD
+CVE-2013-5065,microsoft,Windows,Microsoft Windows Kernel Privilege Escalation Vulnerability,0.05,🟢 STANDARD
+CVE-2002-0367,microsoft,Windows,Microsoft Windows Privilege Escalation Vulnerability,0.047,🟢 STANDARD
+CVE-2015-2387,microsoft,ATM Font Driver,Microsoft ATM Font Driver Privilege Escalation Vulnerability,0.041,🟢 STANDARD
+CVE-2015-2546,microsoft,Win32k,Microsoft Win32k Memory Corruption Vulnerability,0.041,🟢 STANDARD
+CVE-2013-7331,microsoft,Internet Explorer,Microsoft Internet Explorer Information Disclosure Vulnerability,0.04,🟢 STANDARD
+CVE-2015-2360,microsoft,Win32k,Microsoft Win32k Privilege Escalation Vulnerability,0.035,🟢 STANDARD
+CVE-2014-4113,microsoft,Win32k,Microsoft Win32k Privilege Escalation Vulnerability,0.028,🟢 STANDARD
+CVE-2022-24521,microsoft,Windows,Microsoft Windows CLFS Driver Privilege Escalation Vulnerability,0.027,🟢 STANDARD
+CVE-2015-6175,microsoft,Windows,Microsoft Windows Kernel Privilege Escalation Vulnerability,0.023,🟢 STANDARD
+CVE-2015-1769,microsoft,Windows,Microsoft Windows Mount Manager Privilege Escalation Vulnerability,0.021,🟢 STANDARD
