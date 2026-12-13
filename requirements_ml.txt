@@ -1,0 +1,10 @@
+# Versions installées sur le poste de développement (partie Machine Learning)
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+seaborn==0.13.2
+joblib==1.5.3
+# Facultatif (explicabilité SHAP, peut ne pas s'installer sur les Python les plus récents) :
+# shap

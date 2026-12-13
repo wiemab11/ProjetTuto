@@ -1,0 +1,6 @@
+,f1_macro,f1_macro_std,balanced_accuracy,balanced_accuracy_std,accuracy,accuracy_std
+Baseline (classe majoritaire),0.0788,0.0012,0.1667,0.0,0.3098,0.006
+Régression logistique,0.56,0.0695,0.568,0.0714,0.7122,0.0479
+SVM linéaire,0.5623,0.0589,0.5709,0.0606,0.7171,0.034
+Naive Bayes (Complement),0.5405,0.0508,0.544,0.0437,0.7171,0.0418
+Forêt aléatoire,0.5399,0.0669,0.5428,0.0544,0.7146,0.0412

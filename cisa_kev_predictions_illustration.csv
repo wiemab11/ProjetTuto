@@ -1,0 +1,166 @@
+cve_id,vendor_project,product,annee_publication,proba_critical,predit_critical
+CVE-2013-4810,hewlett packard (hp),"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management",2013.0,0.899,True
+CVE-2015-7645,adobe,Flash Player,2015.0,0.886,True
+CVE-2013-0625,adobe,ColdFusion,2013.0,0.868,True
+CVE-2015-0311,adobe,Flash Player,2015.0,0.867,True
+CVE-2013-0632,adobe,ColdFusion,2013.0,0.853,True
+CVE-2015-5119,adobe,Flash Player,2015.0,0.848,True
+CVE-2022-22954,vmware,Workspace ONE Access and Identity Manager,2022.0,0.848,True
+CVE-2010-0738,red hat,JBoss,2010.0,0.846,True
+CVE-2007-3010,alcatel,OmniPCX Enterprise,2007.0,0.842,True
+CVE-2022-26134,atlassian,Confluence Server/Data Center,2022.0,0.84,True
+CVE-2014-3120,elastic,Elasticsearch,2014.0,0.82,True
+CVE-2014-9163,adobe,Flash Player,2014.0,0.814,True
+CVE-2015-0313,adobe,Flash Player,2015.0,0.814,True
+CVE-2009-1151,phpmyadmin,phpMyAdmin,2009.0,0.807,True
+CVE-2005-2773,hewlett packard (hp),OpenView Network Node Manager,2005.0,0.805,True
+CVE-2013-0641,adobe,Reader,2013.0,0.8,True
+CVE-2015-4852,oracle,Oracle WebLogic Server,2015.0,0.788,True
+CVE-2012-4681,oracle,Java SE,2012.0,0.788,True
+CVE-2014-7169,gnu,Bourne-Again Shell (Bash),2014.0,0.785,True
+CVE-2012-1535,adobe,Flash Player,2012.0,0.781,True
+CVE-2011-0611,adobe,Flash Player,2011.0,0.779,True
+CVE-2011-3544,oracle,Java SE JDK and JRE,2011.0,0.774,True
+CVE-2015-0310,adobe,Flash Player,2015.0,0.76,True
+CVE-2015-3113,adobe,Flash Player,2015.0,0.756,True
+CVE-2013-0422,oracle,Java Runtime Environment (JRE),2013.0,0.739,True
+CVE-2015-2590,oracle,Java SE,2015.0,0.733,True
+CVE-2015-2051,d-link,DIR-645 Router,2015.0,0.733,True
+CVE-2010-1871,red hat,JBoss Seam 2,2010.0,0.732,True
+CVE-2014-8439,adobe,Flash Player,2014.0,0.728,True
+CVE-2010-4344,exim,Exim,2010.0,0.727,True
+CVE-2012-5054,adobe,Flash Player,2012.0,0.727,True
+CVE-2015-1635,microsoft,HTTP.sys,2015.0,0.711,True
+CVE-2011-1889,microsoft,Forefront Threat Management Gateway (TMG),2011.0,0.706,True
+CVE-2013-3993,ibm,InfoSphere BigInsights,2014.0,0.704,True
+CVE-2012-1823,php,PHP,2012.0,0.702,True
+CVE-2013-2251,apache,Struts,2013.0,0.698,True
+CVE-2015-3043,adobe,Flash Player,2015.0,0.69,True
+CVE-2012-0507,oracle,Java SE,2012.0,0.683,True
+CVE-2015-5123,adobe,Flash Player,2015.0,0.68,True
+CVE-2015-5122,adobe,Flash Player,2015.0,0.68,True
+CVE-2012-5076,oracle,Java SE,2012.0,0.66,True
+CVE-2009-0927,adobe,Reader and Acrobat,2009.0,0.657,True
+CVE-2010-2572,microsoft,PowerPoint,2010.0,0.65,True
+CVE-2012-1723,oracle,Java SE,2012.0,0.639,True
+CVE-2012-0391,apache,Struts 2,2012.0,0.624,True
+CVE-2014-0496,adobe,Reader and Acrobat,2014.0,0.587,True
+CVE-2011-0609,adobe,Flash Player,2011.0,0.578,True
+CVE-2013-0431,oracle,Java Runtime Environment (JRE),2013.0,0.577,True
+CVE-2015-1427,elastic,Elasticsearch,2015.0,0.545,True
+CVE-2012-0151,microsoft,Windows,2012.0,0.538,True
+CVE-2008-3431,oracle,VirtualBox,2008.0,0.538,True
+CVE-2010-1428,red hat,JBoss,2010.0,0.533,True
+CVE-2022-26486,mozilla,Firefox,,0.533,True
+CVE-2012-2034,adobe,Flash Player,2012.0,0.527,True
+CVE-2010-1297,adobe,Flash Player,2010.0,0.521,True
+CVE-2012-0754,adobe,Flash Player,2012.0,0.521,True
+CVE-2013-3900,microsoft,WinVerifyTrust function,2013.0,0.514,True
+CVE-2007-5659,adobe,Acrobat and Reader,2008.0,0.506,True
+CVE-2012-3152,oracle,Oracle Reports Developer,2012.0,0.495,True
+CVE-2010-2883,adobe,Reader and Acrobat,2010.0,0.494,True
+CVE-2008-2992,adobe,Acrobat and Reader,2008.0,0.487,True
+CVE-2010-3333,microsoft,Office,2010.0,0.486,True
+CVE-2010-0188,adobe,Reader and Acrobat,2010.0,0.479,True
+CVE-2012-0158,microsoft,MSCOMCTL.OCX,2012.0,0.471,True
+CVE-2019-8720,webkitgtk,WebKitGTK,,0.468,True
+CVE-2009-1862,adobe,"Acrobat and Reader, Flash Player",2009.0,0.463,True
+CVE-2022-26485,mozilla,Firefox,,0.459,True
+CVE-2022-22675,apple,macOS,,0.454,True
+CVE-2015-4902,oracle,Java SE,2015.0,0.453,True
+CVE-2022-31460,owl labs,Meeting Owl Pro and Whiteboard Owl,2022.0,0.45,True
+CVE-2010-2861,adobe,ColdFusion,2010.0,0.449,True
+CVE-2014-6352,microsoft,Windows,2014.0,0.445,True
+CVE-2012-0767,adobe,Flash Player,2012.0,0.444,True
+CVE-2013-2465,oracle,Java SE,2013.0,0.439,True
+CVE-2009-3953,adobe,Acrobat and Reader,2010.0,0.439,True
+CVE-2012-0518,oracle,Fusion Middleware,2012.0,0.437,True
+CVE-2013-0074,microsoft,Silverlight,2013.0,0.436,True
+CVE-2014-0546,adobe,Acrobat and Reader,2014.0,0.433,True
+CVE-2014-0780,indusoft,Web Studio,2014.0,0.432,True
+CVE-2014-4114,microsoft,Windows,2014.0,0.42,True
+CVE-2013-2729,adobe,Reader and Acrobat,2013.0,0.401,True
+CVE-2010-0840,oracle,Java Runtime Environment (JRE),2010.0,0.4,True
+CVE-2015-3035,tp-link,Multiple Archer Devices,2015.0,0.398,True
+CVE-2013-0629,adobe,ColdFusion,2013.0,0.39,True
+CVE-2012-1710,oracle,Fusion Middleware,2012.0,0.386,True
+CVE-2013-0640,adobe,Reader and Acrobat,2013.0,0.382,True
+CVE-2013-0631,adobe,ColdFusion,2013.0,0.379,True
+CVE-2009-4324,adobe,Acrobat and Reader,2009.0,0.377,True
+CVE-2010-4345,exim,Exim,2010.0,0.373,True
+CVE-2015-0666,cisco,Prime Data Center Network Manager (DCNM),2015.0,0.366,True
+CVE-2012-2539,microsoft,Word,2012.0,0.358,False
+CVE-2013-2423,oracle,Java Runtime Environment (JRE),2013.0,0.353,False
+CVE-2015-1671,microsoft,Windows,2015.0,0.352,False
+CVE-2013-3346,adobe,Reader and Acrobat,2013.0,0.351,False
+CVE-2006-2492,microsoft,Word,2006.0,0.351,False
+CVE-2022-22960,vmware,Multiple Products,2022.0,0.347,False
+CVE-2015-4495,mozilla,Firefox,2015.0,0.328,False
+CVE-2008-0655,adobe,Acrobat and Reader,2008.0,0.312,False
+CVE-2014-0130,rails,Ruby on Rails,2014.0,0.301,False
+CVE-2012-1856,microsoft,Office,2012.0,0.3,False
+CVE-2015-1130,apple,OS X,2015.0,0.297,False
+CVE-2014-6332,microsoft,Windows,2014.0,0.286,False
+CVE-2010-4398,microsoft,Windows,2010.0,0.279,False
+CVE-2013-1690,mozilla,Firefox and Thunderbird,2013.0,0.272,False
+CVE-2009-0563,microsoft,Office,2009.0,0.257,False
+CVE-2012-1889,microsoft,XML Core Services,2012.0,0.255,False
+CVE-2014-4404,apple,OS X,2014.0,0.254,False
+CVE-2013-1331,microsoft,Office,2013.0,0.245,False
+CVE-2022-20821,cisco,IOS XR,,0.239,False
+CVE-2015-2426,microsoft,Windows,2015.0,0.231,False
+CVE-2011-2005,microsoft,Ancillary Function Driver (afd.sys),2011.0,0.227,False
+CVE-2011-2462,adobe,Acrobat and Reader,2011.0,0.226,False
+CVE-2014-1761,microsoft,Word,2014.0,0.216,False
+CVE-2013-1347,microsoft,Internet Explorer,2013.0,0.215,False
+CVE-2013-3906,microsoft,Graphics Component,2013.0,0.214,False
+CVE-2014-4148,microsoft,Windows,2014.0,0.213,False
+CVE-2013-1675,mozilla,Firefox,2013.0,0.208,False
+CVE-2013-3897,microsoft,Internet Explorer,2013.0,0.199,False
+CVE-2009-3960,adobe,BlazeDS,2010.0,0.197,False
+CVE-2013-3896,microsoft,Silverlight,2013.0,0.196,False
+CVE-2014-0322,microsoft,Internet Explorer,2014.0,0.184,False
+CVE-2015-4068,arcserve,Unified Data Protection (UDP),2015.0,0.18,False
+CVE-2013-2551,microsoft,Internet Explorer,2013.0,0.157,False
+CVE-2014-1776,microsoft,Internet Explorer,2014.0,0.155,False
+CVE-2014-4077,microsoft,Input Method Editor (IME) Japanese,2014.0,0.15,False
+CVE-2006-1547,apache,Struts 1,2006.0,0.148,False
+CVE-2009-3129,microsoft,Excel,2009.0,0.145,False
+CVE-2014-6324,microsoft,Kerberos Key Distribution Center (KDC),2014.0,0.138,False
+CVE-2013-5223,d-link,DSL-2760U,2013.0,0.137,False
+CVE-2015-0071,microsoft,Internet Explorer,2015.0,0.131,False
+CVE-2022-22674,apple,macOS,,0.129,False
+CVE-2015-2545,microsoft,Office,2015.0,0.124,False
+CVE-2012-4969,microsoft,Internet Explorer,2012.0,0.121,False
+CVE-2015-1770,microsoft,Office,2015.0,0.12,False
+CVE-2015-1701,microsoft,Win32k,2015.0,0.117,False
+CVE-2009-1123,microsoft,Windows,2009.0,0.116,False
+CVE-2014-1812,microsoft,Windows,2014.0,0.112,False
+CVE-2004-0210,microsoft,Windows,2004.0,0.108,False
+CVE-2013-3660,microsoft,Win32k,2013.0,0.107,False
+CVE-2014-3153,linux,Kernel,2014.0,0.104,False
+CVE-2010-0232,microsoft,Windows,2010.0,0.102,False
+CVE-2009-2055,cisco,IOS XR,2009.0,0.102,False
+CVE-2010-3035,cisco,IOS XR,2010.0,0.102,False
+CVE-2015-2424,microsoft,PowerPoint,2015.0,0.1,False
+CVE-2015-0016,microsoft,Windows,2015.0,0.1,False
+CVE-2009-0557,microsoft,Office,2009.0,0.096,False
+CVE-2015-1642,microsoft,Office,2015.0,0.083,False
+CVE-2013-5065,microsoft,Windows,2013.0,0.081,False
+CVE-2015-1641,microsoft,Office,2015.0,0.076,False
+CVE-2015-2387,microsoft,ATM Font Driver,2015.0,0.07,False
+CVE-2015-2425,microsoft,Internet Explorer,2015.0,0.06,False
+CVE-2002-0367,microsoft,Windows,2002.0,0.057,False
+CVE-2013-7331,microsoft,Internet Explorer,2014.0,0.057,False
+CVE-2015-2502,microsoft,Internet Explorer,2015.0,0.056,False
+CVE-2022-24521,microsoft,Windows,,0.055,False
+CVE-2015-2419,microsoft,Internet Explorer,2015.0,0.054,False
+CVE-2015-1769,microsoft,Windows,2015.0,0.049,False
+CVE-2014-2817,microsoft,Internet Explorer,2014.0,0.048,False
+CVE-2014-4123,microsoft,Internet Explorer,2014.0,0.043,False
+CVE-2015-2546,microsoft,Win32k,2015.0,0.039,False
+CVE-2022-1096,google,Chromium V8,,0.038,False
+CVE-2015-2360,microsoft,Win32k,2015.0,0.032,False
+CVE-2014-4113,microsoft,Win32k,2014.0,0.031,False
+CVE-2022-1364,google,Chromium V8 Engine,,0.029,False
+CVE-2015-6175,microsoft,Windows,2015.0,0.024,False
