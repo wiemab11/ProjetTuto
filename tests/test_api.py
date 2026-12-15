@@ -44,6 +44,24 @@ def test_predict():
     assert "vecteur" in result
     assert "famille_cwe" in result
 
+def test_predict_short_description():
+    response = client.post(
+        "/predict",
+        json={"description": "abc"}
+    )
+
+    assert response.status_code == 422
+
+
+def test_predict_missing_description():
+    response = client.post(
+        "/predict",
+        json={}
+    )
+
+    assert response.status_code == 422
+
+
 
 def test_predict_empty_description():
     response = client.post(
@@ -51,4 +69,4 @@ def test_predict_empty_description():
         json={"description": ""}
     )
 
-    assert response.status_code == 400
+    assert response.status_code == 422

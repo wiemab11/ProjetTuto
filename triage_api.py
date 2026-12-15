@@ -25,6 +25,18 @@ for _task in ('gravite', 'vecteur', 'familles'):
 def modeles_disponibles():
     """Liste des tâches pour lesquelles un modèle est chargé."""
     return sorted(_BUNDLES)
+def verifier_modeles():
+    """Vérifie la disponibilité des trois modèles nécessaires."""
+
+    modeles_requis = {"gravite", "vecteur", "familles"}
+    modeles_absents = modeles_requis - set(_BUNDLES)
+
+    if modeles_absents:
+        raise RuntimeError(
+            f"Modèles manquants : {', '.join(sorted(modeles_absents))}"
+        )
+
+    return True
 
 
 def predire(description: str) -> dict:
