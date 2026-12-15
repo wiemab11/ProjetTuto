@@ -1,0 +1,49 @@
+
+name: MLOps CI
+
+on:
+  push:
+    branches:
+      - main
+      - feature/mlops
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    name: Test FastAPI
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Récupérer le code source
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Installer Python
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: requirements_ml.txt
+
+      # 3. Installer les dépendances
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements_ml.txt
+          pip install pytest httpx
+
+      # 4. Vérifier les modèles
+      - name: Check ML models
+        run: |
+          test -f models/gravite.joblib
+          test -f models/vecteur.joblib
+          test -f models/familles.joblib
+
+      # 5. Exécuter les tests
+      - name: Run API tests
+        run: |
+          python -m pytest tests/ -v
