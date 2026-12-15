@@ -8,3 +8,11 @@ seaborn==0.13.2
 joblib==1.5.3
 # Facultatif (explicabilité SHAP, peut ne pas s'installer sur les Python les plus récents) :
 # shap
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+scikit-learn
+joblib
+mlflow
