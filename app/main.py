@@ -2,7 +2,7 @@ import time
 import mlflow
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field, ConfigDict
-
+from monitoring.performance import log_prediction
 from triage_api import predire, modeles_disponibles
 
 app = FastAPI(
@@ -72,46 +72,62 @@ def health():
 
 
 
+
 @app.post("/predict", response_model=PredictionResponse)
 def predict(data: Vulnerability):
-
     start_time = time.perf_counter()
+    models = modeles_disponibles()
 
     try:
+        # 1. Effectuer la prédiction
         result = predire(data.description)
 
+        # 2. Calculer la durée
         duration = time.perf_counter() - start_time
 
-        # Créer une exécution MLflow pour cette prédiction
-        with mlflow.start_run(run_name="API-prediction"):
+        # 3. Enregistrer dans le fichier CSV
+        log_prediction(
+            status="success",
+            duration=duration,
+            description_length=len(data.description),
+            models_used=models
+        )
 
-            mlflow.log_param("operation", "prediction")
-            mlflow.log_param("description_length", len(data.description))
-            mlflow.log_param(
-                "models_used",
-                ",".join(modeles_disponibles())
-            )
+        # 4. Enregistrer les métriques dans MLflow
+        try:
+            with mlflow.start_run(run_name="API-prediction"):
+                mlflow.log_param("operation", "prediction")
+                mlflow.log_param("description_length", len(data.description))
+                mlflow.log_param("models_used", ",".join(models))
+                mlflow.log_metric("prediction_duration_seconds", duration)
 
-            mlflow.log_metric(
-                "prediction_duration_seconds",
-                duration
-            )
+                if "gravite" in result:
+                    mlflow.log_metric(
+                        "probability_critical",
+                        result["gravite"]["proba_critical"]
+                    )
 
-            if "gravite" in result:
-                mlflow.log_metric(
-                    "probability_critical",
-                    result["gravite"]["proba_critical"]
-                )
+                if "vecteur" in result:
+                    mlflow.log_metric(
+                        "probability_network",
+                        result["vecteur"]["proba_network"]
+                    )
 
-            if "vecteur" in result:
-                mlflow.log_metric(
-                    "probability_network",
-                    result["vecteur"]["proba_network"]
-                )
+        except Exception as mlflow_error:
+            print(f"Erreur MLflow : {mlflow_error}")
 
         return result
 
     except (ValueError, RuntimeError) as e:
+        duration = time.perf_counter() - start_time
+
+        log_prediction(
+            status="error",
+            duration=duration,
+            description_length=len(data.description),
+            models_used=models
+        )
+
         raise HTTPException(
             status_code=503 if isinstance(e, RuntimeError) else 400,
             detail=str(e)
