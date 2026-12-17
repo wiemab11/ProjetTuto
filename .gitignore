@@ -1,2 +1,28 @@
-.ipynb_checkpoints/
+﻿# Environnements Python
+.venv/
+venv/
+
+# Cache Python et tests
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Fichiers locaux et secrets
+.env
+.env.*
+!.env.example
+
+# MLflow
+mlruns/
+mlflow.db
+*.db
+
+# Données locales Docker
+docker-data/
+
+# Historique local des prédictions
+monitoring/predictions_log.csv
+
+# Rapports générés automatiquement
+monitoring/reports/

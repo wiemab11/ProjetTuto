@@ -1,6 +1,0 @@
-timestamp,status,duration_seconds,description_length,models_used
-2026-12-16T22:04:11.165654+00:00,success,0.010227,83,"familles,gravite,vecteur"
-2026-12-16T22:28:44.714960+00:00,success,0.057835,66,"familles,gravite,vecteur"
-2026-12-16T22:29:31.757916+00:00,success,0.010182,77,"familles,gravite,vecteur"
-2026-12-16T22:30:13.283860+00:00,success,0.011133,67,"familles,gravite,vecteur"
-2026-12-16T22:30:49.010663+00:00,success,0.01614,79,"familles,gravite,vecteur"

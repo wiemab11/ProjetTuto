@@ -1,13 +1,15 @@
-
-FROM python:3.11-slim
+﻿FROM python:3.14-slim
 
 WORKDIR /app
 
-COPY requirements_ml.txt .
+COPY requirements-api.txt .
 
-RUN pip install --no-cache-dir -r requirements_ml.txt
+RUN pip install --no-cache-dir -r requirements-api.txt
 
-COPY . .
+COPY app/ ./app/
+COPY models/ ./models/
+COPY monitoring/performance.py ./monitoring/performance.py
+COPY triage_api.py .
 
 EXPOSE 8000
 
